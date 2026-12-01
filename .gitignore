@@ -1,0 +1,36 @@
+# Upstream pdfcraft checkout (cloned separately to build native libs)
+pdfcraft/
+
+# Rust build artifacts
+target/
+**/target/
+Cargo.lock
+**/*.rs.bk
+
+# Android / Gradle build outputs
+build/
+**/build/
+.gradle/
+**/.gradle/
+.cxx/
+**/.cxx/
+local.properties
+**/local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Compiled native JNI shared libraries (rebuilt via cargo-ndk)
+aurapdf-android/app/src/main/jniLibs/
+
+# Keystores, signing secrets, and credentials
+*.jks
+*.keystore
+KEYSTORE_INFO.txt
+
+# IDE / OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

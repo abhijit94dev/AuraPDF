@@ -1,0 +1,10 @@
+AuraPDF is dual-licensed under the MIT License or the Apache License, Version 2.0, at your option:
+
+- Apache License, Version 2.0 (see LICENSE-APACHE or https://www.apache.org/licenses/LICENSE-2.0)
+- MIT License (see LICENSE-MIT or https://opensource.org/licenses/MIT)
+
+Copyright (c) 2026 Abhijit Das (One94)
+Built upon core open-source crates from storytold/pdfcraft:
+Copyright (c) 2026 ArtCraft Team and the PdfCraft contributors.
+
+Per the upstream NOTICE, the "ArtCraft" and "PdfCraft" trademarks and brand assets are excluded and are NOT used in AuraPDF.

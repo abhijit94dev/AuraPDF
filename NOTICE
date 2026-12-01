@@ -1,0 +1,34 @@
+AuraPDF (com.one94.aurapdf)
+Copyright (c) 2026 Abhijit Das (One94)
+Licensed under the MIT License or the Apache License, Version 2.0, at your option.
+
+AuraPDF builds upon isolated core open-source PDF crates from PdfCraft:
+https://github.com/storytold/pdfcraft
+Copyright (c) 2026 ArtCraft Team and the PdfCraft contributors (MIT OR Apache-2.0).
+
+Required Third-Party Notices:
+
+- hayro 0.7.1 and hayro-interpret 0.7.0 — Apache-2.0 OR MIT, Copyright the hayro authors.
+
+- Foxit standard-14 substitute fonts (bundled via hayro-interpret):
+  Copyright 2014 PDFium Authors. All rights reserved. Original code copyright 2014 Foxit Software Inc.
+  Redistributed under the BSD-3-Clause license.
+
+- CMap resources (bundled via hayro-cmap):
+  Copyright 1990-2023 Adobe. All rights reserved.
+  Redistributed under the BSD-3-Clause license (https://github.com/adobe-type-tools/cmap-resources/blob/master/LICENSE.txt).
+
+- ICU4X segmenter data (bundled via icu_segmenter_data):
+  Copyright © 2020-2024 Unicode, Inc. Portions adapted from ICU4C and/or ICU4J:
+  ICU 1.8.1 to ICU 57.1 © 1995-2016 International Business Machines Corporation and others.
+  Distributed under the Unicode-3.0 license.
+
+- Noto Sans Bengali (aurapdf-core/assets/fonts/NotoSansBengali-Regular.ttf):
+  Licensed under the SIL Open Font License 1.1 (see aurapdf-core/assets/fonts/OFL-NotoSansBengali.txt).
+
+- Inter typeface (bundled via pdfcraft-fonts):
+  Licensed under the SIL Open Font License 1.1.
+
+- lopdf — MIT License.
+- UniFFI — Mozilla Public License 2.0 (build/binding tooling).
+- Java Native Access (JNA) — Apache-2.0 OR LGPL-2.1.
